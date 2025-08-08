@@ -5,6 +5,7 @@ function Founditems() {
     <div className='h-[100px] w-[300px] bg-amber-100'>Founditems
     
    <input type='image' ></input>
+   <input type='image' ></input>
     </div>
   )
 }
