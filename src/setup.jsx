@@ -1,11 +1,11 @@
-import React, { PureComponent } from 'react'
+import React from 'react'
 
-export class setup extends PureComponent {
-  render() {
-    return (
-      <div>setup</div>
-    )
-  }
+function setup() {
+  return (
+    <div>
+      
+    </div>
+  )
 }
 
 export default setup
